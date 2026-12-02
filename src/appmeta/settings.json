@@ -1,0 +1,255 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "language": {
+      "type": "enum",
+      "label": "Language",
+      "default": "en",
+      "options": [
+        {
+          "value": "en",
+          "label": "English"
+        },
+        {
+          "value": "fr",
+          "label": "Francais"
+        },
+        {
+          "value": "es",
+          "label": "Espanol"
+        },
+        {
+          "value": "de",
+          "label": "Deutsch"
+        },
+        {
+          "value": "it",
+          "label": "Italiano"
+        }
+      ]
+    },
+    "scene": {
+      "type": "enum",
+      "label": "Scene in the globe",
+      "default": "chalet",
+      "options": [
+        {
+          "value": "chalet",
+          "label": "The chalet"
+        },
+        {
+          "value": "tree",
+          "label": "The Christmas tree"
+        },
+        {
+          "value": "village",
+          "label": "The village"
+        },
+        {
+          "value": "forest",
+          "label": "The forest"
+        }
+      ]
+    },
+    "greeting": {
+      "type": "enum",
+      "label": "Message on the back",
+      "default": "christmas",
+      "options": [
+        {
+          "value": "christmas",
+          "label": "Merry Christmas (in the app's language)"
+        },
+        {
+          "value": "newyear",
+          "label": "Happy New Year (in the app's language)"
+        },
+        {
+          "value": "holidays",
+          "label": "Happy holidays (in the app's language)"
+        },
+        {
+          "value": "own",
+          "label": "My own text (below)"
+        }
+      ]
+    },
+    "message": {
+      "type": "string",
+      "label": "My own text",
+      "default": "Let it snow!",
+      "max_length": 40
+    },
+    "amount": {
+      "type": "enum",
+      "label": "Amount of snow",
+      "default": "normal",
+      "options": [
+        {
+          "value": "light",
+          "label": "Light"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "heavy",
+          "label": "Heavy"
+        }
+      ]
+    },
+    "live": {
+      "type": "boolean",
+      "label": "Snow in the globe when it really snows outside (Open-Meteo)",
+      "default": false
+    },
+    "place": {
+      "type": "enum",
+      "label": "Your city, for the real snow",
+      "default": "paris",
+      "options": [
+        {
+          "value": "paris",
+          "label": "Paris"
+        },
+        {
+          "value": "lyon",
+          "label": "Lyon"
+        },
+        {
+          "value": "toulouse",
+          "label": "Toulouse"
+        },
+        {
+          "value": "nice",
+          "label": "Nice"
+        },
+        {
+          "value": "chamonix",
+          "label": "Chamonix"
+        },
+        {
+          "value": "brussels",
+          "label": "Brussels"
+        },
+        {
+          "value": "geneva",
+          "label": "Geneva"
+        },
+        {
+          "value": "zurich",
+          "label": "Zurich"
+        },
+        {
+          "value": "london",
+          "label": "London"
+        },
+        {
+          "value": "dublin",
+          "label": "Dublin"
+        },
+        {
+          "value": "amsterdam",
+          "label": "Amsterdam"
+        },
+        {
+          "value": "berlin",
+          "label": "Berlin"
+        },
+        {
+          "value": "munich",
+          "label": "Munich"
+        },
+        {
+          "value": "frankfurt",
+          "label": "Frankfurt"
+        },
+        {
+          "value": "vienna",
+          "label": "Vienna"
+        },
+        {
+          "value": "innsbruck",
+          "label": "Innsbruck"
+        },
+        {
+          "value": "madrid",
+          "label": "Madrid"
+        },
+        {
+          "value": "barcelona",
+          "label": "Barcelona"
+        },
+        {
+          "value": "lisbon",
+          "label": "Lisbon"
+        },
+        {
+          "value": "rome",
+          "label": "Rome"
+        },
+        {
+          "value": "milan",
+          "label": "Milan"
+        },
+        {
+          "value": "oslo",
+          "label": "Oslo"
+        },
+        {
+          "value": "stockholm",
+          "label": "Stockholm"
+        },
+        {
+          "value": "helsinki",
+          "label": "Helsinki"
+        },
+        {
+          "value": "reykjavik",
+          "label": "Reykjavik"
+        },
+        {
+          "value": "montreal",
+          "label": "Montreal"
+        },
+        {
+          "value": "quebec",
+          "label": "Quebec City"
+        },
+        {
+          "value": "toronto",
+          "label": "Toronto"
+        },
+        {
+          "value": "newyork",
+          "label": "New York"
+        },
+        {
+          "value": "chicago",
+          "label": "Chicago"
+        },
+        {
+          "value": "tokyo",
+          "label": "Tokyo"
+        },
+        {
+          "value": "position",
+          "label": "My position (below)"
+        }
+      ]
+    },
+    "position": {
+      "type": "string",
+      "label": "My position: lat, lon",
+      "default": "48.85, 2.35",
+      "max_length": 40
+    },
+    "demo": {
+      "type": "boolean",
+      "label": "Demo: pretend it is snowing outside",
+      "default": false
+    }
+  }
+}
